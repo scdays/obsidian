@@ -37,4 +37,3 @@
 | 2026-12-01 | 概详设计 | 方案A扩展，新增 FR-08 与 AC-07/AC-08 | frontmatter revision v1.2 |
 | 2026-12-02 | 需求分析 | 逐文件处置类型声明扩展，新增 FR-09 与 AC-09 | frontmatter revision v1.3 |
 | 2026-12-07 | 归档迁移 | 文档集自项目 docs 复制入落盘根，原件保留 | 据本次迁移记录 |
-# obsidian
